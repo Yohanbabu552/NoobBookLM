@@ -1,0 +1,14 @@
+{
+  "name": "tavily_search",
+  "description": "Search the internet in real-time for current information, prices, news, and facts. Use this tool when you need up-to-date information that's not in your training data, such as current prices, recent events, or real-time data. This tool provides you with web search capabilities and internet access.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "The search query - what you want to find on the internet (e.g., 'iPhone 15 price', 'latest news on AI', 'current USD to EUR exchange rate')"
+      }
+    },
+    "required": ["query"]
+  }
+}

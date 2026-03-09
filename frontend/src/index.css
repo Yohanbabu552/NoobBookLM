@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Zete Graph Design System — Slate + Indigo Professional Theme
+ *
+ * A clean, modern palette for enterprise AI/document platforms.
+ * Inspired by Linear, Notion, and Vercel design systems.
+ *
+ * Color Reference:
+ * - Background: slate-50 (#F8FAFC) - cool neutral off-white
+ * - Surface: white (#FFFFFF) - cards, panels
+ * - Text Primary: slate-900 (#0F172A) - deep ink
+ * - Text Muted: slate-500 (#64748B) - cool medium gray
+ * - Primary: indigo-600 (#4F46E5) - confident, professional blue-violet
+ * - Border: slate-200 (#E2E8F0) - crisp neutral gray
+ */
+
+@layer base {
+  :root {
+    /* Background — cool slate off-white, gives depth against white cards */
+    --background: 210 40% 98%;          /* slate-50 (#F8FAFC) */
+    --foreground: 222 47% 11%;          /* slate-900 (#0F172A) — deep ink */
+
+    /* Card / Panel surfaces — pure white */
+    --card: 0 0% 100%;                  /* white */
+    --card-foreground: 222 47% 11%;     /* slate-900 */
+
+    /* Popovers */
+    --popover: 0 0% 100%;              /* white */
+    --popover-foreground: 222 47% 11%; /* slate-900 */
+
+    /* Primary — Indigo 600: confident, professional */
+    --primary: 239 84% 67%;            /* indigo-500 (#6366F1) — vibrant but not harsh */
+    --primary-foreground: 0 0% 100%;   /* white on indigo */
+
+    /* Secondary — soft slate wash */
+    --secondary: 210 40% 96%;          /* slate-100 (#F1F5F9) */
+    --secondary-foreground: 222 47% 11%; /* slate-900 */
+
+    /* Muted elements */
+    --muted: 210 40% 96%;              /* slate-100 */
+    --muted-foreground: 215 16% 47%;   /* slate-500 (#64748B) */
+
+    /* Accent — light indigo tint for hover states */
+    --accent: 226 100% 97%;            /* indigo-50 (#EEF2FF) */
+    --accent-foreground: 239 84% 67%;  /* indigo-500 */
+
+    /* Destructive — modern red */
+    --destructive: 0 84% 60%;          /* red-500 (#EF4444) */
+    --destructive-foreground: 0 0% 100%; /* white */
+
+    /* Borders and inputs — crisp neutral */
+    --border: 214 32% 91%;             /* slate-200 (#E2E8F0) */
+    --input: 214 32% 91%;              /* slate-200 */
+    --ring: 239 84% 67%;               /* indigo-500 for focus rings */
+
+    /* Border radius */
+    --radius: 0.5rem;
+
+    /* Sidebar — slate dark panel */
+    --sidebar-background: 222 47% 11%; /* slate-900 — dark sidebar */
+    --sidebar-foreground: 210 40% 98%; /* slate-50 — light text */
+    --sidebar-primary: 239 84% 67%;    /* indigo-500 */
+    --sidebar-primary-foreground: 0 0% 100%; /* white */
+    --sidebar-accent: 217 33% 17%;     /* slate-800 — subtle hover */
+    --sidebar-accent-foreground: 210 40% 98%; /* slate-50 */
+    --sidebar-border: 217 33% 17%;     /* slate-800 */
+    --sidebar-ring: 239 84% 67%;       /* indigo-500 */
+  }
+
+  .dark {
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 239 84% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 33% 17%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217 33% 17%;
+    --sidebar-ring: 239 84% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
